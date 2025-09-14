@@ -11,3 +11,6 @@ python/Decorator/__pycache__
 python/ProxyPattern/__pycache__
 python/test
 python/facade/__pycache__
+python/composite/__pycache__
+python/composite/components/__pycache__
+python/composite/utils/__pycache__
